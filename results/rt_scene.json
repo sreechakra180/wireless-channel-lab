@@ -1,0 +1,21 @@
+{
+  "carrier_hz": 3500000000.0,
+  "street_canyon": {
+    "paths": 6,
+    "path_loss_db": 75.85,
+    "rms_delay_spread_ns": 4.21,
+    "max_excess_delay_ns": 13.4
+  },
+  "munich": {
+    "paths": 7,
+    "path_loss_db": 81.14,
+    "rms_delay_spread_ns": 96.47,
+    "max_excess_delay_ns": 756.8
+  },
+  "checks": {
+    "los_delay_error_ps": 0.000448,
+    "los_gain_error_db": 7.29e-07,
+    "los_doppler_error_hz": 1.36e-05,
+    "ground_bounce_delay_error_ps": 0.00941
+  }
+}

@@ -1,0 +1,7 @@
+[
+  {"name": "phy_theory_tests", "env": "core", "cmd": "-m pytest -q -n 3 tests"},
+  {"name": "link_sweeps", "env": "core", "cmd": "src/experiments.py"},
+  {"name": "sionna_ldpc", "env": "docker:ece-sionna", "cmd": "python src/sionna_links.py ldpc"},
+  {"name": "sionna_links", "env": "docker:ece-sionna", "cmd": "python src/sionna_links.py links"},
+  {"name": "sionna_rt", "env": "docker:ece-sionna", "cmd": "python src/rt_scene.py"}
+]
